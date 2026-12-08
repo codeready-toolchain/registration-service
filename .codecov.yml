@@ -13,3 +13,7 @@ coverage:
     - "build/*"
     - "openshift-ci/*"
     - "test/*"
+
+comment:
+  layout: "header, diff, flags, tree"
+  behavior: default

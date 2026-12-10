@@ -37,10 +37,10 @@ github.com/chenzhuoyu/iasm v0.9.1 h1:tUHQJXo3NhBqw6s33wkGn9SP3bvrWLdlVIJ3hQBL7P0
 github.com/chenzhuoyu/iasm v0.9.1/go.mod h1:Xjy2NpN3h7aUqeqM+woSuuvxmIe6+DDsiNLIrkAmYog=
 github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 h1:aBangftG7EVZoUb69Os8IaYg++6uMOdKK83QtkkvJik=
 github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2/go.mod h1:qwXFYgsP6T7XnJtbKlf1HP8AjxZZyzxMmc+Lq5GjlU4=
-github.com/codeready-toolchain/api v0.0.0-20261124082612-04e0e4655cee h1:1QkaZ8QEbXKstywQ9wx7YEH1iXFCcRD8KNEo06Y5SgE=
-github.com/codeready-toolchain/api v0.0.0-20261124082612-04e0e4655cee/go.mod h1:Ro+ZnSAcT+8T/Zhv6tEwnhhAjdXLaDXt/AUJ2MSPvzk=
-github.com/codeready-toolchain/toolchain-common v0.0.0-20261124090041-0bbe82c4969f h1:RIXgtSorMfdUcMOhre++YMFHRDFEpkpvim8KwAGy8BI=
-github.com/codeready-toolchain/toolchain-common v0.0.0-20261124090041-0bbe82c4969f/go.mod h1:MXfcmWbqyDHwsSG5Ivje7yVz36fw2uUpm42yMM44Oi4=
+github.com/codeready-toolchain/api v0.0.0-20261209080720-f53af52b6da4 h1:bV19LbgfKBXz2trPmMhDNKlRitr8rZ8+QZu5DbMYBos=
+github.com/codeready-toolchain/api v0.0.0-20261209080720-f53af52b6da4/go.mod h1:tu8TWozo/hfbaoiIzx9udnmgwDmkD+8SWcVYETrUVdo=
+github.com/codeready-toolchain/toolchain-common v0.0.0-20261209081326-ea9cfad74957 h1:TSzW3AsnbFxPiGDajJDDBGRP8xueO11kx7f3zgUSWhQ=
+github.com/codeready-toolchain/toolchain-common v0.0.0-20261209081326-ea9cfad74957/go.mod h1:Z/VFZoy6zMvdxP0VLhj37NnWGboDETouoLy2i3B8NMU=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
@@ -248,8 +248,8 @@ github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 h1:C3w9PqII01/Oq
 github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822/go.mod h1:+n7T8mK8HuQTcFwEeznm/DIxMOiR9yIdICNftLE1DvQ=
 github.com/nbio/st v0.0.0-20140626010706-e9e8d9816f32 h1:W6apQkHrMkS0Muv8G/TipAy/FJl/rCYT0+EuS8+Z0z4=
 github.com/nbio/st v0.0.0-20140626010706-e9e8d9816f32/go.mod h1:9wM+0iRr9ahx58uYLpLIr5fm8diHn0JbqRycJi6w0Ms=
-github.com/nyaruka/phonenumbers v1.2.2 h1:OwVjf7Y4uHoK9VJUrA8ebR0ha2yc6sEYbfrwkq0asCY=
-github.com/nyaruka/phonenumbers v1.2.2/go.mod h1:wzk2qq7qwsaBKrfbkWKdgHYOOH+QFTesSpIq53ELw8M=
+github.com/nyaruka/phonenumbers v1.8.1 h1:2K9YMQuv1dCGqjjzB1DwmdCe89khT4KPBQb2CxAMMlU=
+github.com/nyaruka/phonenumbers v1.8.1/go.mod h1:fsKPJ70O9JetEA4ggnJadYTFWwtGPvu/lETTXNXq6Cs=
 github.com/onsi/ginkgo v1.16.5 h1:8xi0RTUf59SOSfEtZMvwTvXYMzG4gV23XVHOZiXNtnE=
 github.com/onsi/ginkgo/v2 v2.23.3 h1:edHxnszytJ4lD9D5Jjc4tiDkPBZ3siDeJJkUZJJVkp0=
 github.com/onsi/ginkgo/v2 v2.23.3/go.mod h1:zXTP6xIp3U8aVuXN8ENK9IXRaTjFnpVB9mGmaSRvxnM=
